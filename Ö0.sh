@@ -17,10 +17,10 @@ print_header() {
     echo -e "\n${GREEN}[+] $1${XX}"
 }
 
-
+clear
 
 echo -e "${YELLOW}***************************************************"
-echo "  System info"
+echo "  Välkommen till mitt RECON-skript för Linux-miljö"
 echo "  Körs av: $USER | Datum: $(date '+%Y-%m-%d %H:%M:%S')"
 echo "  Körs med $0"
 echo -e "***************************************************${XX}" 
@@ -65,4 +65,4 @@ print_header "LISTNING PORTS"
 netstat -ln | grep "LISTEN "
 fi
 print_header "TEST AV NÄTVERK"
-ping 8.8.8.8
+ping -c 4 8.8.8.8
