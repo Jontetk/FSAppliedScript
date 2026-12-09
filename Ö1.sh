@@ -6,6 +6,7 @@
 # Author:       Jonathan Karlsson
 # Last Update:  2026-12-08
 
+#AI har använts för formatering av rubriker
 
 # Färgkoder för snyggare utdata i terminalen 
 GREEN='\033[0;32m'
@@ -66,3 +67,10 @@ netstat -ln | grep "LISTEN "
 fi
 print_header "TEST AV NÄTVERK"
 ping -c 4 8.8.8.8
+
+# 5. Inspirerat av linpeas
+print_header "INSTALLERADE PAKET"
+dpkg --list | cat
+
+print_header "SÖK EFTER PRIVATA NYCKLAR"
+timeout 30 grep -rl '\-\-\-\-\-BEGIN .* PRIVATE KEY\-\-\-\-\-' "/" 2>/dev/null
