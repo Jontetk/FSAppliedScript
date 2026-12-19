@@ -2,7 +2,7 @@
 Mapp för övning 2 i applied script
 
 ## modified_hash
-modified_hash.py Är en omskriven version av hash.py som automatiskt kollar crackstation om hashen finns. 
+modified_hash.py Är en omskriven version av hash.py som automatiskt kollar crackstation om hashen finns. Kräver selenium
 
 ## safe-hash
 safe-hash.py Är filen som skapar bara hashes som output
