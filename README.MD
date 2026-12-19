@@ -1,3 +1,9 @@
 # Script från övningar i kursen Applied Script på Frans Schartaus Handelsinstitut
 ## 1-mini-linux
-1-mini-linux innehåller skriptet från Övning 1
+1-mini-linux innehåller skript från Övning 1
+
+## 2-mini-hash
+2-mini-hash innehåller skript från Övning 2
+
+## 3-mini-edr
+3-mini-edr innehåller skript från Övning 3
