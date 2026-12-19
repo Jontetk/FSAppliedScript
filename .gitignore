@@ -1,3 +1,4 @@
 *.txt
 !requirements.txt
 !my_passwords.txt
+.env
