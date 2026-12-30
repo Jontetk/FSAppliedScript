@@ -1,4 +1,7 @@
 # Script från övningar i kursen Applied Script på Frans Schartaus Handelsinstitut
+
+Information om varje del finns i README i varje mapp
+
 ## 1-mini-linux
 1-mini-linux innehåller skript från Övning 1
 
